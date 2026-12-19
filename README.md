@@ -28,7 +28,7 @@ Type `@managelm` in Copilot Chat to check system status, manage packages, config
 ## Features
 
 - **Natural language** — describe tasks in plain English; the extension picks the right tool
-- **34 built-in tools** — modelled on the ManageLM MCP tools: tasks, scans, 13 fleet searches, hosting connectors and actions, task history and revert
+- **33 built-in tools** — modelled on the ManageLM MCP tools: tasks, scans, 13 fleet searches, hosting connectors and actions, task history and revert
 - **Interactive tasks** — when the agent needs input, Copilot asks you and answers automatically
 - **Scans that wait** — security, inventory, access, certificate and activity scans return their result
 - **Cross-infrastructure search** — agents, inventory, security issues, activity, SSH keys, sudo, certificates, monitors, backups, credentials, keystore, cloud resources
@@ -102,7 +102,7 @@ No SSH, no inbound ports on your servers.
 | `answer_task` / `follow_up_task` | Answer a task waiting for input / continue a conversation |
 | `get_task_status` / `get_task_history` / `get_task_changes` / `revert_task` | Task results, history, file changes and revert |
 
-Tasks and scans run on one server at a time. Scheduled tasks are not covered: MCP's `search_schedules` has no counterpart here. On an account set to No LLM, `run_task`, `answer_task`, `follow_up_task` and `get_agent_skills` are unavailable; searches and scans still work. Approving agents, users, API keys and webhooks are managed in the portal.
+Tasks and scans run on one server at a time. Scheduled tasks are not covered: MCP's `search_schedules` has no counterpart here, and neither have the `manage_` tools (`manage_schedule`, `manage_security`, `manage_certificate`, `manage_monitor`, `manage_backup`, `manage_agent`): an API key cannot call them. On an account set to No LLM, `run_task`, `answer_task`, `follow_up_task` and `get_agent_skills` are unavailable; searches and scans still work. Approving agents, users, API keys and webhooks are managed in the portal.
 
 ## Requirements
 

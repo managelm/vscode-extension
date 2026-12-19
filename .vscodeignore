@@ -3,3 +3,6 @@ tsconfig.json
 .gitignore
 node_modules/**
 .vscode-test/**
+CLAUDE.md
+deploy.sh
+package.sh
