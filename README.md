@@ -48,7 +48,7 @@ Or download the `.vsix` from [GitHub Releases](https://github.com/managelm/vscod
 
 ### 2. Configure
 
-1. In the ManageLM portal, go to **Settings > MCP & API > API Keys** and create a key. It acts as you, limited to the authorizations you tick: add **Assets** for scans, **Hosting** for VM actions, **Credentials** / **Keystore** to search those
+1. In the ManageLM portal, go to **Settings > Apps & API > API Keys** and create a key. It acts as you, limited to the authorizations you tick: add **Assets** for scans, **Hosting** for VM actions, **Credentials** / **Keystore** to search those
 2. Open VS Code **Settings** (`Cmd+,` / `Ctrl+,`) and search for **ManageLM**
 3. Set your **API Key**, and your **Portal URL** if self-hosting
 
@@ -109,7 +109,7 @@ Tasks and scans run on one server at a time. Scheduled tasks are not covered: MC
 - **VS Code 1.99+** with GitHub Copilot Chat
 - **ManageLM account** — [sign up free](https://app.managelm.com/register) (up to 10 agents)
 - **ManageLM Agent** — installed on each server you want to manage
-- **API Key** — from Portal > Settings > MCP & API
+- **API Key** — from Portal > Settings > Apps & API
 
 ## Development
 

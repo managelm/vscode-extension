@@ -51,7 +51,7 @@
         "managelm.apiKey": {
           "type": "string",
           "default": "",
-          "description": "ManageLM API key (from Portal > Settings > MCP & API)"
+          "description": "ManageLM API key (from Portal > Settings > Apps & API)"
         }
       }
     }
